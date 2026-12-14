@@ -6,7 +6,7 @@
 
 - **デザインデータからの実装**:Figma・XDのデザインをもとに、画面を実装します。
 - **既存サイトの改修**:WordPressのサイトを含め、既存のコードを読んだうえでの改修や、進行中の案件への途中からの参加に対応してきました。
-- **Next.js/TypeScriptでの小規模な開発**:ハンドメイド作家の方の業務支援システムを、提案から運用まで1名で担当しました(有償。運用・保守を継続中)。公開版(データはすべて架空)は次の2つです。
+- **Next.js/TypeScriptでの小規模な開発**:個人で活動する作家の方の業務を支える小規模なシステムを、提案から運用まで1名で担当しました(有償。運用・保守を継続中)。公開版(データはすべて架空)は次の2つです。
   - [handmade-dashboard-showcase](https://github.com/matuiti/handmade-dashboard-showcase):業務支援ダッシュボード
   - [handmade-inventory-showcase](https://github.com/matuiti/handmade-inventory-showcase):姉妹アプリの在庫チェックアプリ
 
